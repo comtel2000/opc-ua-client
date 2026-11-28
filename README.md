@@ -17,6 +17,17 @@ What is required:
 mvn clean install
 java -jar opcua-ui/target/opc-ua-client-jar-with-dependencies.jar
 ```
+## PackML Sample Server
+The module [`opcua-packml-server`](opcua-packml-server/README.md) is a small OPC UA server that exposes a PackML
+(OPC 30050 / ISA-TR88) machine based on the official PackML nodeset. It also explains which structure a server needs
+to be PackML compatible.
+
+```shell
+mvn -pl opcua-packml-server -am package
+java -jar opcua-packml-server/target/opc-ua-packml-server-jar-with-dependencies.jar
+```
+Endpoint: `opc.tcp://localhost:4840/packml`
+
 ## OPC-UA Simulation Server
 
 |                        Endpoint URL                          |         Link               |

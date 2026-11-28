@@ -223,3 +223,8 @@ non-blocking XML processor, which can be obtained at:
     * license/LICENSE.aalto-xml.txt (Apache License 2.0)
   * HOMEPAGE:
     * http://wiki.fasterxml.com/AaltoHome
+
+opcua-packml-server/src/main/resources/nodesets/Opc.Ua.PackML.NodeSet2.xml
+Copyright (c) 2005-2020 The OPC Foundation, Inc. All rights reserved.
+OPC Foundation MIT License 1.00, http://opcfoundation.org/License/MIT/1.00/
+Source: https://github.com/OPCFoundation/UA-Nodeset/tree/latest/PackML
